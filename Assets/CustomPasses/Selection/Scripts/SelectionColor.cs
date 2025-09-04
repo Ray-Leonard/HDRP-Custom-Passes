@@ -24,9 +24,9 @@ public class SelectionColor : MonoBehaviour
 
         var propertyBlock = new MaterialPropertyBlock();
         rndr.GetPropertyBlock(propertyBlock);
-
+        
         propertyBlock.SetColor("_SelectionColor", selectionColor);
-
+        
         rndr.SetPropertyBlock(propertyBlock);
     }
 }
